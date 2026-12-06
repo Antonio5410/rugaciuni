@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rugăciunile Rozariului</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="hail_mary.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-star">✦</div>
+    <h1>Rugăciunile Rozariului</h1>
+    <p class="subtitle">În <span id="count"></span> de limbi ale lumii</p>
+  </header>
+
+  <main class="container">
+
+    <section class="prayer-card" aria-live="polite">
+      <div id="prayer-tabs" class="prayer-tabs" role="tablist"></div>
+      <div class="prayer-meta">
+        <span id="language-name" class="language-name">Alege o limbă</span>
+        <span id="language-counter" class="language-counter"></span>
+      </div>
+      <h2 id="prayer-title" class="prayer-title">✝</h2>
+      <p id="prayer" class="prayer-text">Apasă pe una dintre limbile de mai jos pentru a citi rugăciunea.</p>
+      <p id="prayer-note" class="prayer-note" hidden></p>
+      <div class="player">
+        <button id="play" class="play-btn" type="button">
+          <span class="play-icon" aria-hidden="true">▶</span>
+          <span id="play-label">Ascultă</span>
+        </button>
+        <span id="play-source" class="play-source"></span>
+      </div>
+      <audio id="audio" preload="none"></audio>
+      <div class="prayer-nav">
+        <button id="prev" class="nav-btn" title="Limba anterioară (←)">‹ Anterioara</button>
+        <button id="random" class="nav-btn nav-btn--accent" title="Limbă aleatorie">Aleatoriu</button>
+        <button id="next" class="nav-btn" title="Limba următoare (→)">Următoarea ›</button>
+      </div>
+    </section>
+
+    <section class="languages">
+      <input id="search" class="search" type="search" placeholder="Caută o limbă…" autocomplete="off">
+      <div id="language-list" class="language-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    „Bucură-te, Marie” de pe
+    <a href="https://www.holyrosary.com.au/hail-mary-in-50-languages.htm" target="_blank" rel="noopener">holyrosary.com.au</a> ·
+    „Tatăl nostru”, „Mărire Tatălui” și înregistrările audio de pe
+    <a href="https://dominicweb.eu/en/prayers/" target="_blank" rel="noopener">dominicweb.eu</a> ·
+    punctele de la fiecare limbă arată ce rugăciuni sunt disponibile
+  </footer>
+
+  <script src="rugaciuni_data.js"></script>
+  <script src="hail_mary.js"></script>
+</body>
+</html>
